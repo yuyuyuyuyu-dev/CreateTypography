@@ -32,9 +32,21 @@ class CreateTypographyFromFontFamilyTest {
             // Arrange
             val fontFamily =
                 FontFamily(
-                    Font(identity = "Poppins-Regular", data = readResource("/font/Poppins-Regular.ttf"), weight = FontWeight.Normal),
-                    Font(identity = "Poppins-Medium", data = readResource("/font/Poppins-Medium.ttf"), weight = FontWeight.Medium),
-                    Font(identity = "Poppins-Bold", data = readResource("/font/Poppins-Bold.ttf"), weight = FontWeight.Bold),
+                    Font(
+                        identity = "Poppins-Regular",
+                        data = readResource("/font/Poppins-Regular.ttf"),
+                        weight = FontWeight.Normal,
+                    ),
+                    Font(
+                        identity = "Poppins-Medium",
+                        data = readResource("/font/Poppins-Medium.ttf"),
+                        weight = FontWeight.Medium,
+                    ),
+                    Font(
+                        identity = "Poppins-Bold",
+                        data = readResource("/font/Poppins-Bold.ttf"),
+                        weight = FontWeight.Bold,
+                    ),
                 )
             var textStyle by mutableStateOf(namedTextStyles.first())
             setContent {

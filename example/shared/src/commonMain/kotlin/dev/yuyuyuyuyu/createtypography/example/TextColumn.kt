@@ -16,64 +16,24 @@ fun TextColumn(modifier: Modifier = Modifier) =
         verticalArrangement = Arrangement.SpaceEvenly,
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Text(
-            text = "displayLarge",
-            style = MaterialTheme.typography.displayLarge,
-        )
-        Text(
-            text = "displayMedium",
-            style = MaterialTheme.typography.displayMedium,
-        )
-        Text(
-            text = "displaySmall",
-            style = MaterialTheme.typography.displaySmall,
-        )
-        Text(
-            text = "headlineLarge",
-            style = MaterialTheme.typography.headlineLarge,
-        )
-        Text(
-            text = "headlineMedium",
-            style = MaterialTheme.typography.headlineMedium,
-        )
-        Text(
-            text = "headlineSmall",
-            style = MaterialTheme.typography.headlineSmall,
-        )
-        Text(
-            text = "titleLarge",
-            style = MaterialTheme.typography.titleLarge,
-        )
-        Text(
-            text = "titleMedium",
-            style = MaterialTheme.typography.titleMedium,
-        )
-        Text(
-            text = "titleSmall",
-            style = MaterialTheme.typography.titleSmall,
-        )
-        Text(
-            text = "bodyLarge",
-            style = MaterialTheme.typography.bodyLarge,
-        )
-        Text(
-            text = "bodyMedium",
-            style = MaterialTheme.typography.bodyMedium,
-        )
-        Text(
-            text = "bodySmall",
-            style = MaterialTheme.typography.bodySmall,
-        )
-        Text(
-            text = "labelLarge",
-            style = MaterialTheme.typography.labelLarge,
-        )
-        Text(
-            text = "labelMedium",
-            style = MaterialTheme.typography.labelMedium,
-        )
-        Text(
-            text = "labelSmall",
-            style = MaterialTheme.typography.labelSmall,
-        )
+        val typography = MaterialTheme.typography
+        listOf(
+            "displayLarge" to typography.displayLarge,
+            "displayMedium" to typography.displayMedium,
+            "displaySmall" to typography.displaySmall,
+            "headlineLarge" to typography.headlineLarge,
+            "headlineMedium" to typography.headlineMedium,
+            "headlineSmall" to typography.headlineSmall,
+            "titleLarge" to typography.titleLarge,
+            "titleMedium" to typography.titleMedium,
+            "titleSmall" to typography.titleSmall,
+            "bodyLarge" to typography.bodyLarge,
+            "bodyMedium" to typography.bodyMedium,
+            "bodySmall" to typography.bodySmall,
+            "labelLarge" to typography.labelLarge,
+            "labelMedium" to typography.labelMedium,
+            "labelSmall" to typography.labelSmall,
+        ).forEach { (name, style) ->
+            Text(text = name, style = style)
+        }
     }
