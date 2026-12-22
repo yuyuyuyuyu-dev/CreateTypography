@@ -42,7 +42,7 @@ kotlin {
         }
     }
 
-    jvm("desktop")
+    jvm()
 
     iosArm64()
     iosSimulatorArm64()
@@ -70,7 +70,7 @@ kotlin {
             implementation(libs.compose.components.resources)
             implementation(libs.compose.uiToolingPreview)
         }
-        named("desktopTest").dependencies {
+        jvmTest.dependencies {
             implementation(kotlin("test"))
             implementation(libs.compose.uiTest)
             implementation(compose.desktop.currentOs)
