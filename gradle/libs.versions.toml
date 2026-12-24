@@ -8,7 +8,7 @@ ktlint = "15.0.1"
 ktlintCli = "1.8.0"
 material3 = "1.13.0"
 vanniktechMavenPublish = "0.37.0"
-versionCatalogUpdate = "1.1.2"
+versionCatalogUpdate = "1.1.3"
 
 [libraries]
 androidx-compose-ui-text-googlefonts = { module = "androidx.compose.ui:ui-text-google-fonts", version.ref = "googleFonts" }
